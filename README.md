@@ -590,9 +590,13 @@ void assert_failed(uint8_t *file, uint32_t line)
 ```
 
 ## Output screen shots of proteus  :
-<img width="1908" height="1198" alt="image" src="https://github.com/user-attachments/assets/2f4a4c60-07b3-48c4-8c9f-2ecf87026706" />
-<img width="1908" height="1128" alt="image" src="https://github.com/user-attachments/assets/cde60475-23a0-4dee-9b3d-88ac3614a27c" />
-<img width="1752" height="1022" alt="image" src="https://github.com/user-attachments/assets/008f3583-51a4-4f11-b584-8f6a953e693a" />
+
+
+<img width="1680" height="1021" alt="image" src="https://github.com/user-attachments/assets/bd742d84-c3e3-4128-9bfd-101b41bd4fa9" />
+
+<img width="1652" height="1030" alt="image" src="https://github.com/user-attachments/assets/f0632424-bbb7-4f5d-b05b-bbc0060e2ec3" />
+<img width="1590" height="1013" alt="image" src="https://github.com/user-attachments/assets/304e79eb-ba3d-42db-8536-84626027f25e" />
+
 
 
 

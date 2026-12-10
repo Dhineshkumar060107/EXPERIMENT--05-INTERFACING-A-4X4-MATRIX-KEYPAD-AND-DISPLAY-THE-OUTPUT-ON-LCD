@@ -180,6 +180,10 @@ https://engineeringxpert.com/wp-content/uploads/2022/04/26.png
 
 ![image](https://user-images.githubusercontent.com/36288975/233856904-99eb708a-c907-4595-9025-c9dbd89b8879.png)
 
+## GPIO SELECTION
+<img width="1905" height="1167" alt="image" src="https://github.com/user-attachments/assets/5c64929f-334c-4556-a5e8-9f034de93fee" />
+
+
 ## CIRCUIT DIAGRAM 
  <img width="962" height="688" alt="image" src="https://github.com/user-attachments/assets/081cb70c-f260-4141-83e8-e6829131db33" />
 
